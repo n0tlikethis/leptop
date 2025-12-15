@@ -1,0 +1,3 @@
+### Ini Apa?
+
+Terkadang kita kebingungan dalam menentukan pilihan hidup. Hal ini juga berlaku ketika kita ingin menentukan laptop apa yang ingin dibeli: apakah laptop gaming yang katanya “buat kuliah”, notebook yang ringan tapi speknya pas-pasan, atau pilihan lainnya. Belum lagi ketemu sama kaum mendang-mending, yang selalu bilang “nambah dikit dapet ini”, padahal dikitnya setara sebulan makan mie instan. Maka dari itu, program ini mencoba untuk membantu kamu menentukan pilihan laptop yang paling masuk akal sesuai kebutuhan, preferensi, dan budget, tanpa harus terseret arus saran tidak realistis dari sekitar.
